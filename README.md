@@ -15,7 +15,7 @@
   <a href="https://www.zakariashakib.tech/#contact">Contact</a>
 </p>
 
-I'm a software developer and AI researcher at Wuhan Institute of Technology. Originally from Rajshahi, Bangladesh, I build web and mobile applications and study how computer vision can solve practical problems.
+I'm a Computer Science student at Wuhan Institute of Technology. Originally from Rajshahi, Bangladesh, I build web and mobile applications and study how computer vision can solve practical problems.
 
 ## Selected projects
 
